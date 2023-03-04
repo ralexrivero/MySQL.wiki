@@ -1,5 +1,15 @@
 # SQL Avanzado
 
+```sql
+
+```
+
+## Tabla de contenidos
+
+- [[Tablas virtuales | tablas-virtuales_es]]
+
+<!-- content to be reordered-->
+
 # MySQL Advanced
 
 ## Filtering data using AND, OR and NOT logial operators
