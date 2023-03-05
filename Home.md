@@ -9,6 +9,34 @@ El material del curso está divido en 3 partes: El material teórico desarrollad
 
 El objetivo del curso es conocer los fundamentos de las bases de datos relacionales y aprender a utilizar SQl para realizar consultas a bases de datos relacionales. Familiarizarse con el uso de herramientas de administración de bases de datos como MySQL y PostgreSQL mediante la linea de comandos y el uso de interfaces gráficas.
 
+## Docker container
+
+💡 El curso se desarrollará en un contenedor de `docker`, para ello se debe instalar `docker` en el equipo y ejecutar los siguientes comandos para crear un contenedor con la imagen de `MySQL`.
+
+- `docker pull mysql:latest`
+- `docker run -d -it --rm -v /path/to/files:/code --name mysql -e MYSQL_ROOT_PASSWORD=secret mysql:latest`
+- `docker exec -it mysql bash`
+
+- acceder a `mysql`
+
+```bash
+mysql -u root -p
+```
+
+- ingresar contraseña
+
+- ejecutar archivo `sql` desde la linea de comandos
+
+```bash
+mysql -u root -p < /code/MySQL/mysql/01-create_college.sql
+```
+
+- ejecutar archivo `sql` desde `mysql`
+
+```sql
+source /code/SQL/mysql/01.sql;
+```
+
 ## Contenido
 
 ### SQL básico
