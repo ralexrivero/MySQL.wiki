@@ -13,8 +13,8 @@ El objetivo del curso es conocer los fundamentos de las bases de datos relaciona
 
 ### SQL básico
 
-[[SQL básico | basic/intro_es]]
+[[SQL básico | basico-intro]]
 
 ### SQL avanzado
 
-[[SQL avanzado | advanced/intro_es]]
+[[SQL avanzado | avanzado-intro]]
