@@ -16,7 +16,7 @@ En resumen, las tablas virtuales en SQL son vistas lógicas de los datos almacen
 
 Las vistas son tablas virtuales que se crean a partir de una consulta y son muy útiles para simplificar las consultas y para restringir el acceso a los datos. Las vistas utilizan datos almacenados en otras tablas, pero no almacenan datos por sí mismas.
 
-> 💡 *Las vistas actúan como una interfaz que provee acceso a los datos existentes en una tabla.*
+> 📝 *Las vistas actúan como una interfaz que provee acceso a los datos existentes en una tabla.*
 
 ## Crear tablas virtuales
 
@@ -35,7 +35,7 @@ Las tablas virtuales **no ocupan espacio en disco** porque no existen físicamen
 
 **Mejoran el rendimiento** de las consultas al permitir al motor de la base de datos optimizar la consulta para recuperar sólo los datos necesarios. En lugar de tener que acceder a múltiples tablas físicas para obtener los datos necesarios para la consulta, el motor de la base de datos puede utilizar la tabla virtual para acceder sólo a los datos necesarios.
 
-> 📝 Las tablas virtuales son una herramienta útil para simplificar consultas complejas, permitir vistas personalizadas de los datos, ahorrar espacio en disco y mejorar el rendimiento de las consultas en una base de datos SQL.
+> 📝 *Las tablas virtuales son una herramienta útil para simplificar consultas complejas, permitir vistas personalizadas de los datos, ahorrar espacio en disco y mejorar el rendimiento de las consultas en una base de datos SQL.*
 
 ## Manipulación de datos en la tabla base
 
