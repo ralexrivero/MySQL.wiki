@@ -44,6 +44,20 @@ ON table1.column1 = table2.column1
 WHERE condition;
 ```
 
+## Renombrar una tabla virtual
+
+```sql
+RENAME TABLE view_name TO new_view_name;
+```
+
+## Eliminar una tabla virtual
+
+```sql
+DROP VIEW view_name;
+```
+
+Este comando no tiene impacto sobre la tabla original
+
 ### Ventajas de las tablas virtuales
 
 **Simplifican el acceso a los datos.** Las vistas permiten a los usuarios acceder a los datos de una tabla sin tener que conocer la estructura de la tabla. Pueden usarse tablas virtuales para simplificar como los usuarios consultan y acceden a la base de datos.
