@@ -18,10 +18,31 @@ Las vistas son tablas virtuales que se crean a partir de una consulta y son muy 
 
 > 📝 *Las vistas actúan como una interfaz que provee acceso a los datos existentes en una tabla.*
 
+### Usos de las tablas virtuales
+
+Crear un subconjunto de datos de una tabla física, con columnas especificas.
+Combinar datos desde multiples tablas en una.
+
 ## Crear tablas virtuales
 
+Crear una tabla virtual
 
+```sql
+CREATE VIEW view_name AS
+SELECT table1.column1, table1.column2,
+FROM table1,
+WHERE condition;
+```
 
+Crear una tabla virtual desde multiples tablas
+
+```sql
+CREATE VIEW view_name AS
+SELECT table1.column1, table1.column2, table2.column1, table2.column2,
+FROM table1 INNER JOIN table2
+ON table1.column1 = table2.column1
+WHERE condition;
+```
 
 ### Ventajas de las tablas virtuales
 
