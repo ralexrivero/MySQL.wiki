@@ -6,7 +6,7 @@
 
 ## Tabla de contenidos
 
-- [[Tablas virtuales | tablas-virtuales_es]]
+- [[Tablas virtuales | avanzado-tablas-virtuales]]
 
 <!-- content to be reordered-->
 
