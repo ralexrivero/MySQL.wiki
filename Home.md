@@ -34,7 +34,7 @@ mysql -u root -p < /code/MySQL/mysql/01-create_college.sql
 - ejecutar archivo `sql` desde `mysql`
 
 ```sql
-source /code/SQL/mysql/01.sql;
+source /code/MySQL/mysql/01-create_college.sql;
 ```
 
 ## Contenido
