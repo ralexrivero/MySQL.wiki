@@ -10,7 +10,7 @@
 
 <!-- content to be reordered-->
 
-# MySQL Advanced
+<!-- # MySQL Advanced
 
 ## Filtering data using AND, OR and NOT logial operators
 
@@ -289,3 +289,4 @@ A subquery is an inner query placed whitin an outer query. The inner query is th
 https://learnsql.com/blog/sql-subquery-examples/
 https://www.mysqltutorial.org/mysql-subquery/
 https://www.w3resource.com/sql/subqueries/understanding-sql-subqueries.php
+ -->
