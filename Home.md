@@ -47,7 +47,6 @@ source /code/MySQL/mysql/01-create_college.sql;
 
 [[SQL avanzado | avanzado-intro]]
 
-
 <!--
 SQL - Structured Query Language
 
